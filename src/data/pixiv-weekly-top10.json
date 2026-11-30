@@ -1,210 +1,225 @@
 {
-  "generatedAt": "2026-11-23T11:24:58.774853Z",
+  "generatedAt": "2026-11-30T12:29:40.095023Z",
   "source": "pixivpy3:illust_ranking(mode=week)",
   "total": 10,
   "items": [
     {
       "rank": 1,
-      "id": "152186331",
-      "title": "ダイナマイト利休",
-      "userName": "色素",
-      "userId": "19517828",
-      "artworkUrl": "https://www.pixiv.net/artworks/152186331",
-      "thumbnailUrl": "/pixiv-weekly/152186331.jpg",
+      "id": "152421696",
+      "title": "🌙",
+      "userName": "Sheya",
+      "userId": "11764388",
+      "artworkUrl": "https://www.pixiv.net/artworks/152421696",
+      "thumbnailUrl": "/pixiv-weekly/152421696.jpg",
       "fallbackThumbnailUrls": [
-        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/18/00/00/29/152186331_p0_master1200.jpg"
+        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/01/24/03/152421696_p0_master1200.jpg"
       ],
-      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/18/00/00/29/152186331_p0_master1200.jpg",
+      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/01/24/03/152421696_p0_master1200.jpg",
       "tags": [
-        "Fate/GrandOrder",
-        "FGO",
-        "ダイナマイト利休",
-        "仕事絵",
-        "FGOご本人",
-        "第三再臨",
-        "フォーリナー(Fate)",
-        "ぐだぐだぷにぷにウォーズ!",
-        "千利休(Fate)"
+        "白髪",
+        "HonkaiStarRail",
+        "崩壊スターレイル",
+        "崩坏星穹铁道",
+        "Nihilux",
+        "アッハ",
+        "開拓者(スターレイル)",
+        "星(スターレイル)",
+        "虚照",
+        "星虚"
       ]
     },
     {
       "rank": 2,
-      "id": "152177140",
-      "title": "お寿司",
+      "id": "152445222",
+      "title": "たまご寿司",
       "userName": "チャイ",
       "userId": "1096811",
-      "artworkUrl": "https://www.pixiv.net/artworks/152177140",
-      "thumbnailUrl": "/pixiv-weekly/152177140.jpg",
+      "artworkUrl": "https://www.pixiv.net/artworks/152445222",
+      "thumbnailUrl": "/pixiv-weekly/152445222.jpg",
       "fallbackThumbnailUrls": [
-        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/20/30/08/152177140_p0_master1200.jpg"
+        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/20/30/23/152445222_p0_master1200.jpg"
       ],
-      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/20/30/08/152177140_p0_master1200.jpg",
+      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/20/30/23/152445222_p0_master1200.jpg",
       "tags": [
         "オリジナル",
-        "擬態",
-        "寿司",
+        "たにゃご寿司",
+        "素晴らしきほっこりの世界",
         "いきものごはん",
-        "にゃぎり寿司",
-        "にゃり",
         "食べ物1000users入り",
-        "その猫はもらった",
         "にゃにこれかわいい",
-        "オリジナル1000users入り"
+        "マグ……いや、タマゴだ",
+        "海苔帯",
+        "オリジナル3000users入り"
       ]
     },
     {
       "rank": 3,
-      "id": "152118896",
-      "title": "マスターですから",
-      "userName": "幸永",
-      "userId": "743604",
-      "artworkUrl": "https://www.pixiv.net/artworks/152118896",
-      "thumbnailUrl": "/pixiv-weekly/152118896.jpg",
+      "id": "152418695",
+      "title": "●○●○",
+      "userName": "hakusai",
+      "userId": "1589657",
+      "artworkUrl": "https://www.pixiv.net/artworks/152418695",
+      "thumbnailUrl": "/pixiv-weekly/152418695.jpg",
       "fallbackThumbnailUrls": [
-        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/16/02/22/11/152118896_p0_master1200.jpg"
+        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/00/04/24/152418695_p0_master1200.jpg"
       ],
-      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/16/02/22/11/152118896_p0_master1200.jpg",
+      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/00/04/24/152418695_p0_master1200.jpg",
       "tags": [
-        "松永弾正(Fate)",
-        "Fate/GrandOrder",
-        "全国のラフムホイホイ",
-        "採集決戦",
-        "藤丸立香",
-        "絆って何だっけ"
+        "魔法少女まどか☆マギカ",
+        "ほむまど",
+        "鹿目まどか",
+        "まどか☆マギカ1000users入り",
+        "足袋",
+        "美樹さやか",
+        "巴マミ"
       ]
     },
     {
       "rank": 4,
-      "id": "152150835",
-      "title": "果實恩典",
-      "userName": "Say HANa",
-      "userId": "1443093",
-      "artworkUrl": "https://www.pixiv.net/artworks/152150835",
-      "thumbnailUrl": "/pixiv-weekly/152150835.jpg",
+      "id": "152468557",
+      "title": "🤔",
+      "userName": "遊ハち",
+      "userId": "72177771",
+      "artworkUrl": "https://www.pixiv.net/artworks/152468557",
+      "thumbnailUrl": "/pixiv-weekly/152468557.jpg",
       "fallbackThumbnailUrls": [
-        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/00/00/32/152150835_p0_master1200.jpg"
+        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/25/12/19/39/152468557_p0_master1200.jpg"
       ],
-      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/00/00/32/152150835_p0_master1200.jpg",
+      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/25/12/19/39/152468557_p0_master1200.jpg",
       "tags": [
-        "女の子",
-        "少女",
-        "オリジナル",
-        "魔女"
+        "イラスト",
+        "B案",
+        "毒かも!?",
+        "毒うさぎ",
+        "消毒…?",
+        "まぜるな危険",
+        "おまえが言うな"
       ]
     },
     {
       "rank": 5,
-      "id": "152150828",
-      "title": "楽烯Roky",
-      "userName": "梅原生（せい）",
-      "userId": "3906246",
-      "artworkUrl": "https://www.pixiv.net/artworks/152150828",
-      "thumbnailUrl": "/pixiv-weekly/152150828.jpg",
+      "id": "152438043",
+      "title": "RIBBON🎀",
+      "userName": "寺田てら",
+      "userId": "2764844",
+      "artworkUrl": "https://www.pixiv.net/artworks/152438043",
+      "thumbnailUrl": "/pixiv-weekly/152438043.jpg",
       "fallbackThumbnailUrls": [
-        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/00/00/31/152150828_p0_master1200.jpg"
+        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/17/04/52/152438043_p0_master1200.jpg"
       ],
-      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/00/00/31/152150828_p0_master1200.jpg",
+      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/17/04/52/152438043_p0_master1200.jpg",
       "tags": [
-        "女の子",
-        "依頼絵",
-        "ピンク髪"
+        "オリジナル"
       ]
     },
     {
       "rank": 6,
-      "id": "152158507",
-      "title": "個人メモ：コントラポスト",
+      "id": "152426139",
+      "title": "個人メモ：腕の奥行表現",
       "userName": "漫画素材工房",
       "userId": "16776564",
-      "artworkUrl": "https://www.pixiv.net/artworks/152158507",
-      "thumbnailUrl": "/pixiv-weekly/152158507.jpg",
+      "artworkUrl": "https://www.pixiv.net/artworks/152426139",
+      "thumbnailUrl": "/pixiv-weekly/152426139.jpg",
       "fallbackThumbnailUrls": [
-        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/06/00/24/152158507_p0_master1200.jpg"
+        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/06/00/26/152426139_p0_master1200.jpg"
       ],
-      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/06/00/24/152158507_p0_master1200.jpg",
+      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/06/00/26/152426139_p0_master1200.jpg",
       "tags": [
         "漫画素材工房",
         "描き方",
         "人体",
         "身体",
         "美術解剖学",
-        "胴体",
-        "コントラポスト"
+        "腕",
+        "前に出した腕",
+        "ボノレノフ",
+        "講座1000users入り"
       ]
     },
     {
       "rank": 7,
-      "id": "152153447",
-      "title": "無題",
-      "userName": "なま",
-      "userId": "57664744",
-      "artworkUrl": "https://www.pixiv.net/artworks/152153447",
-      "thumbnailUrl": "/pixiv-weekly/152153447.jpg",
+      "id": "152488265",
+      "title": "手持ちバウンドモブトレーナー絵まとめ",
+      "userName": "大津",
+      "userId": "40972048",
+      "artworkUrl": "https://www.pixiv.net/artworks/152488265",
+      "thumbnailUrl": "/pixiv-weekly/152488265.jpg",
       "fallbackThumbnailUrls": [
-        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/01/01/29/152153447_p0_master1200.jpg"
+        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/25/23/06/27/152488265_p0_master1200.jpg"
       ],
-      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/01/01/29/152153447_p0_master1200.jpg",
+      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/25/23/06/27/152488265_p0_master1200.jpg",
       "tags": [
-        "学園アイドルマスター",
-        "倉本千奈",
-        "氷渡香名江"
+        "絵",
+        "アズマオウ",
+        "愛がなければ描けない",
+        "ポケモン擬人化",
+        "ポケモン"
       ]
     },
     {
       "rank": 8,
-      "id": "152186676",
-      "title": "無題",
-      "userName": "水視ずみ🐟",
-      "userId": "5588940",
-      "artworkUrl": "https://www.pixiv.net/artworks/152186676",
-      "thumbnailUrl": "/pixiv-weekly/152186676.jpg",
+      "id": "152418945",
+      "title": "kokuriko",
+      "userName": "Shigure@PATREON",
+      "userId": "7110271",
+      "artworkUrl": "https://www.pixiv.net/artworks/152418945",
+      "thumbnailUrl": "/pixiv-weekly/152418945.jpg",
       "fallbackThumbnailUrls": [
-        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/18/00/02/41/152186676_p0_master1200.jpg"
+        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/00/09/39/152418945_p0_master1200.jpg"
       ],
-      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/18/00/02/41/152186676_p0_master1200.jpg",
+      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/00/09/39/152418945_p0_master1200.jpg",
       "tags": [
-        "オリジナル",
-        "創作",
-        "オリキャラ",
-        "女の子",
-        "オリジナル1000users入り"
+        "ブルーアーカイブ",
+        "BlueArchive",
+        "ブルアカ",
+        "コクリコ(ブルーアーカイブ)",
+        "ランジェリー",
+        "ぱんつ",
+        "ガーターストッキング",
+        "美脚長",
+        "巨乳",
+        "下着姿"
       ]
     },
     {
       "rank": 9,
-      "id": "152160876",
-      "title": "no title",
-      "userName": "餅千歳あぐり",
-      "userId": "61028298",
-      "artworkUrl": "https://www.pixiv.net/artworks/152160876",
-      "thumbnailUrl": "/pixiv-weekly/152160876.jpg",
+      "id": "152444614",
+      "title": "ブレイクスルー！⚡️",
+      "userName": "のう",
+      "userId": "2460057",
+      "artworkUrl": "https://www.pixiv.net/artworks/152444614",
+      "thumbnailUrl": "/pixiv-weekly/152444614.jpg",
       "fallbackThumbnailUrls": [
-        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/08/27/28/152160876_p0_master1200.jpg"
+        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/20/15/22/152444614_p0_master1200.jpg"
       ],
-      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/08/27/28/152160876_p0_master1200.jpg",
+      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/24/20/15/22/152444614_p0_master1200.jpg",
       "tags": [
-        "東方",
-        "東方Project",
-        "古明地こいし"
+        "GUMI",
+        "d0tc0mmie",
+        "VOCALOID"
       ]
     },
     {
       "rank": 10,
-      "id": "152175169",
-      "title": "学マスまとめ",
-      "userName": "ko",
-      "userId": "18176477",
-      "artworkUrl": "https://www.pixiv.net/artworks/152175169",
-      "thumbnailUrl": "/pixiv-weekly/152175169.jpg",
+      "id": "152412468",
+      "title": "カワイイからカッコイイまで",
+      "userName": "あんぢい",
+      "userId": "123845284",
+      "artworkUrl": "https://www.pixiv.net/artworks/152412468",
+      "thumbnailUrl": "/pixiv-weekly/152412468.jpg",
       "fallbackThumbnailUrls": [
-        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/19/43/56/152175169_p0_master1200.jpg"
+        "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/23/21/55/26/152412468_p0_master1200.jpg"
       ],
-      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/17/19/43/56/152175169_p0_master1200.jpg",
+      "originalThumbnailUrl": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/11/23/21/55/26/152412468_p0_master1200.jpg",
       "tags": [
-        "学園アイドルマスター",
-        "倉本千奈",
-        "花海佑芽",
-        "Pドル"
+        "ゼンゼロ",
+        "千夏(ゼンゼロ)",
+        "南宮羽",
+        "アリア(ゼンゼロ)",
+        "妄想エンジェル",
+        "ゼンレスゾーンゼロ",
+        "可愛い",
+        "カッコいい"
       ]
     }
   ]
